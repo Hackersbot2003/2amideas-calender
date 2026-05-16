@@ -73,4 +73,4 @@ export const QUICK_PROMPTS = [
   '📖 DSA practice daily at 7 PM for 2 hours',
 ];
 
-export const API_BASE = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:5000/api';
+export const API_BASE = process.env.EXPO_PUBLIC_API_URL ;
